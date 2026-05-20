@@ -1,0 +1,27 @@
+.strengths {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f9fbff;
+  border-radius: 10px;
+}
+
+.strengths-title {
+  margin-bottom: 15px;
+  font-size: 30px;
+  border-left: 4px solid teal;
+  padding-left: 10px;
+}
+
+.strengths-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.strength-item {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}

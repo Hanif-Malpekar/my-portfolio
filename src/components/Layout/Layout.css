@@ -1,0 +1,22 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  padding: 20px;
+  gap: 20px;
+  align-items: flex-start;
+   background:goldenrod;
+}
+
+.left {
+  flex: 1;
+  background:goldenrod;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.right {
+  flex: 1;
+  background: goldenrod;
+  border-radius: 10px;
+  padding: 20px;
+}

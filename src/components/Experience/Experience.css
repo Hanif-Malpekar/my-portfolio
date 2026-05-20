@@ -1,0 +1,51 @@
+.experience {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f9fbff;
+  border-radius: 10px;
+}
+
+.exp-title {
+  margin-bottom: 15px;
+  font-size: 30px;
+  border-left: 4px solid orange;
+  padding-left: 10px;
+}
+
+.exp-container {
+  display: flex;
+  gap: 15px;
+}
+
+.exp-card {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 10px;
+  flex: 1;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.exp-years {
+  text-align: center;
+  min-width: 60px;
+}
+
+.exp-years h2 {
+  color: orange;
+}
+
+.exp-years p {
+  font-size: 15px;
+}
+
+.exp-info h3 {
+  margin-bottom: 5px;
+  font-size: 20px;
+}
+
+.exp-info p {
+  font-size: 20px;
+  color: #555;
+}

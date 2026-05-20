@@ -1,0 +1,19 @@
+.about {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f9fbff;
+  border-radius: 10px;
+}
+
+.about-title {
+  margin-bottom: 10px;
+  font-size: 30px;
+  border-left: 4px solid blue;
+  padding-left: 10px;
+}
+
+.about p {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 10px;
+}
